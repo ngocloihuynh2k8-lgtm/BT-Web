@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiệm sách An Nhiên</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="logo">
+                <img src="img/logo.jpg" alt="Book">
+                Tiệm sách An Nhiên
+            </a>
+            <button type="button" class="menu" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+                ☰
+            </button>
+            <nav class="site-nav" id="siteNav">
+                <a href="#combo">Bộ 3 cuốn sách</a>
+                <a href="#trich-dan">Trích dẫn</a>
+                <a href="#goi-y">Đọc cuốn nào trước?</a>
+                <a href="#dang-ky" class="btn btn-primary btn-sm">Đặt ngay</a>
+            </nav>
+        </div>
+    </header>
+    <main id="top">
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="badge badge-soft">Tuyển tập hay 2026. 3 tác phẩm đáng đọc</p>
+                    <h1>Ba cuốn sách mở ra tư duy và hành trình sống khác biệt</h1>
+                    <p class="hero-desc">
+                        Khám phá trọn bộ 3 cuốn
+                        <strong>Đắc Nhân Tâm</strong>,
+                        <strong>Nhà Giả Kim</strong> và
+                        <strong>Cà phê cùng Tony</strong>
+                        — từ nghệ thuật giao tiếp tinh tế, dũng khí theo đuổi ước mơ
+                        đến nguồn cảm hứng bất tận từ những câu chuyện đời thường.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#combo" class="btn btn-primary">
+                            Khám phá ngay 
+                        </a>
+                        <a href="#dang-ky" class="btn btn-outline">Đăng ký mua ngay</a>
+                    </div>
+
+                    <div class="trust-stats">
+                        <div>
+                            <strong>3 cuốn</strong>
+                            <span>Tác phẩm kinh điển</span>
+                        </div>
+                        <div>
+                            <strong>220.000đ</strong>
+                            <span>Combo tiết kiệm 43.000đ</span>
+                        </div>
+                        <div>
+                            <strong>Freeship</strong>
+                            <span>Khi đặt combo 3 cuốn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="book-fan">
+                        <img src="img/q1.jpg" alt="Đắc Nhân Tâm" class="fan-book fan-left">
+                        <img src="img/q2.jpg" alt="Nhà Giả Kim" class="fan-book fan-center">
+                        <img src="img/q3.jpg" alt="Cà phê cùng Tony" class="fan-book fan-right">
+                    </div>
+                    <p class="rating-pill">
+                        <span class="dot-gold" aria-hidden="true"></span>
+                        4.9/5 . 12k+ đánh giá
+                    </p>
+                </div>
+            </div>
+        </section>
+
+         <section id="combo" class="section section-alt">
+            <div class="container">
+                <p class="section-eyebrow">Bộ sưu tập chọn lọc</p>
+                <h2 class="section-title">3 cuốn không thể thiếu trên kệ</h2>
+                <p class="section-subtitle">
+                    Mỗi cuốn mang một màu sắc riêng: kỹ năng giao tiếp, triết lý theo đuổi
+                    ước mơ và bài học khởi nghiệp gần gũi với người trẻ Việt.                
+                </p>
+
+                <div class="book-grid">
+                    <article class="book-card">
+                        <div class="book-thumb">
+                            <img src="img/q1.jpg" alt="Đắc Nhân Tâm" loading="lazy">
+                        </div>
+                        <span class="badge badge-green">Kỹ năng giao tiếp</span>
+                        <h3>Đắc Nhân Tâm</h3>
+                        <p class="book-meta">
+                            Tác giả: Dale Carnegie . 320 trang
+                        </p>
+                        <p class="book-desc">
+                            Cẩm nang nghệ thuật thu phục lòng người giúp bạn lắng nghe sâu sắc hơn,
+                            giải quyết bất đồng khéo léo và xây dựng mối quan hệ bền vững.
+                        </p>
+                        <ul class="book-points points-green">
+                            <li>30 nguyên tắc ứng xử thực tế, dễ nhớ</li>
+                            <li>Giảm xung đột trong học tập &amp; công việc</li>
+                            <li>Bản dịch tiếng Việt súc tích, dễ đọc</li>
+                        </ul>
+                        <div class="book-footer">
+                            <div class="price-row">
+                                <strong class="price">89.000đ</strong>
+                                <del>105.000đ</del>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-full select-book-btn" data-book="Đắc Nhân Tâm (89.000đ)">
+                                Mua ngay
+                            </button>
+                        </div>
+                    </article>
+                    <!--Cuốn 2-->
+                    <article class="book-card">
+                        <div class="book-thumb">
+                            <img src="img/q2.jpg" alt="Nhà Giả Kim">
+                        </div>
+                        <span class="badge badge-blue">Văn học truyền cảm hứng</span>
+                        <h3>Nhà Giả Kim</h3>
+                        <p class="book-meta">
+                            Tác giả: Paulo Coelho · 228 trang
+                        </p>
+                        <p class="book-desc">
+                            Câu chuyện về chàng chăn cừu Santiago băng qua sa mạc tìm kho báu —
+                            lời nhắc nhẹ nhàng rằng điều quý giá nhất nằm ngay trên hành trình.
+                        </p>
+                        <ul class="book-points points-blue">
+                            <li>Hơn 65 triệu bản bán ra toàn cầu</li>
+                            <li>Ngôn ngữ giàu hình ảnh, lắng đọng</li>
+                            <li>Trích dẫn truyền cảm hứng cho nhiều thế hệ</li>
+                        </ul>
+                        <div class="book-footer">
+                            <div class="price-row">
+                                <strong class="price">79.000đ</strong>
+                                <del>92.000đ</del>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-full select-book-btn" data-book="Nhà Giả Kim (79.000đ)">
+                                Mua ngay
+                            </button>
+                        </div>
+                    </article>
+                    <!--Cuốn 3-->
+                    <article class="book-card">
+                        <div class="book-thumb">
+                            <img src="img/q3.jpg" alt="Cà phê cùng Tony">
+                        </div>
+                        <span class="badge badge-coffee">Tư duy và lối sống</span>
+                        <h3>Cà phê cùng Tony</h3>
+                        <p class="book-meta">Tác giả: Tony Buổi Sáng · 268 trang</p>
+                        <p class="book-desc">
+                            Tập hợp những câu chuyện hóm hỉnh nhưng sâu cay về thái độ làm việc,
+                            học ngoại ngữ, tự lập và tinh thần dám nghĩ dám làm của người trẻ.
+                        </p>
+                        <ul class="book-points points-coffee">
+                            <li>Giọng văn vui nhộn, gần gũi, dễ đồng cảm</li>
+                            <li>Bài học thực tế cho sinh viên &amp; người mới đi làm</li>
+                            <li>Mở ra năng lượng tích cực mỗi buổi sáng</li>
+                        </ul>
+                        <div class="book-footer">
+                            <div class="price-row">
+                                <strong class="price">95.000đ</strong>
+                                <del>110.000đ</del>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-full select-book-btn" data-book="Cà phê cùng Tony (95.000đ)">
+                                Mua ngay
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="combo-banner">
+                    <div>
+                        <p class="combo-eyebrow">Ưu đãi combo độc quyền</p>
+                        <h3>Trọn bộ 3 cuốn chỉ 220.000đ (giá gốc 263.000đ)</h3>
+                        <p class="combo-sub">
+                            Tặng kèm 3 bookmark thiết kế riêng + freeship toàn quốc
+                        </p>
+                    </div>
+                    <button type="button" class="btn btn-primary select-book-btn" data-book="Combo 3 cuốn (220.000đ)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+         </section>
+         <section id="trich-dan" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    Trích dẫn hay &amp; Cảm nhận độc giả
+                </h2>
+                <div class="carousel-tabs" role="tablist">
+                    <button type="button" class="carousel-tab" data-slide="0" role="tab">01 Đắc Nhân Tâm</button>
+                    <button type="button" class="carousel-tab" data-slide="1" role="tab">02 Nhà Giả Kim</button>
+                    <button type="button" class="carousel-tab" data-slide="2" role="tab">03 Cà phê cùng Tony</button>
+                </div>
+                <div class="carousel">
+                    <button type="button" class="carousel-arrow" id="prevBtn" aria-label="Slide trước">
+                        ←
+                    </button>
+                    <div class="carousel-viewport">
+                        <div class="carousel-track" id="carouselTrack">
+                            <article class="carousel-slide slide-green">
+                                <span class="quote-mark" aria-hidden="true">“</span>
+                                <blockquote>
+                                    Cách duy nhất để giành được lợi thế trong một cuộc tranh cãi là hãy tránh nó.
+                                </blockquote>
+                                <p class="stars" aria-label="5 trên 5 sao">★★★★★</p>
+                                <p class="quote-source">Trích từ “Đắc Nhân Tâm” — Dale Carnegie</p>
+                                <p class="quote-reader">“Áp dụng ngay khi làm việc nhóm, mình thấy mọi người lắng nghe nhau hơn hẳn.” — Hoàng Nam</p>
+                            </article>
+
+                            <article class="carousel-slide slide-blue">
+                                <span class="quote-mark" aria-hidden="true">“</span>
+                                <blockquote>
+                                    Khi bạn thực sự mong muốn một điều gì đó, cả vũ trụ sẽ hợp lực giúp bạn đạt được điều ấy.
+                                </blockquote>
+                                <p class="stars" aria-label="5 trên 5 sao">★★★★★</p>
+                                <p class="quote-source">Trích từ “Nhà Giả Kim” — Paulo Coelho</p>
+                                <p class="quote-reader">
+                                    “Cuốn sách ngắn nhưng đọc xong khiến mình dám nộp hồ sơ học bổng nước ngoài.” — Minh Anh
+                                </p>
+                            </article>
+
+                            <article class="carousel-slide slide-coffee">
+                                <span class="quote-mark" aria-hidden="true">“</span>
+                                <blockquote>
+                                    Tuổi trẻ đáng giá bao nhiêu? Nó đáng giá từng buổi sáng bạn dám dậy sớm và rèn luyện chính mình.
+                                </blockquote>
+                                <p class="stars" aria-label="5 trên 5 sao">★★★★★</p>
+                                <p class="quote-source">Cảm hứng từ “Cà phê cùng Tony” — Tony Buổi Sáng</p>
+                                <p class="quote-reader">“Vừa bật cười vừa giật mình vì thấy bóng dáng mình trong từng câu chuyện.” — Đức Huy</p>
+                            </article>
+                        </div>
+                    </div>
+                    <button  type="button" class="carousel-arrow" id="nextBtn" aria-label="Slide tiếp theo">
+                        →
+                    </button>
+                </div>
+                <div class="carousel-indicators">
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <span class="carousel-counter" id="carouselCounter">Slide 1 / 3</span>
+                </div>
+            </div>
+         </section>
+
+         <section id="goi-y" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Nên bắt đầu đọc cuốn nào trước?</h2>
+        <div class="guide-grid">
+          <article class="guide-card guide-green">
+            <p class="guide-when">Bạn muốn giao tiếp tự tin &amp; khéo léo hơn</p>
+            <h3>Bắt đầu với Đắc Nhân Tâm</h3>
+            <p class="guide-note">Học cách lắng nghe, ghi nhớ tên và thuyết phục mà không gây phản cảm.</p>
+          </article>
+
+          <article class="guide-card guide-blue">
+            <p class="guide-when">Bạn đang băn khoăn về định hướng ước mơ</p>
+            <h3>Bắt đầu với Nhà Giả Kim</h3>
+            <p class="guide-note">Nhẹ nhàng, truyền cảm hứng và giúp bạn can đảm thử những điều mới.</p>
+          </article>
+
+          <article class="guide-card guide-coffee">
+            <p class="guide-when">Bạn cần động lực hành động mỗi ngày</p>
+            <h3>Bắt đầu với Cà phê cùng Tony</h3>
+            <p class="guide-note">Vui vẻ, thực tế, truyền lửa tinh thần tự học và kỷ luật cho người trẻ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dang-ky" class="section">
+        <div class="container">
+            <h2 class="section-title">Đăng ký mua ngay</h2>
+            <div class="register-grid">
+                <form id="contactForm" class="form-card" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Họ và tên *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="VD: Trần Thị Lan" required>
+                            <small class="error-msg" id="fullNameError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Địa chỉ *</label>
+                            <input type="text" id="address" name="address" placeholder="VD: Quận 1, TP. HCM" required>
+                            <small class="error-msg" id="addressError"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="lan.tran@gmail.com" required>
+                            <small class="error-msg" id="emailError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="0912345678" required>
+                            <small class="error-msg" id="phoneError"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookChoice">Chọn sách / combo *</label>
+                            <select id="bookChoice" name="bookChoice" required>
+                                <option value="">--Chọn--</option>
+                                <option value="Combo 3 cuốn (220.000đ)">Combo 3 cuốn (220.000đ)</option>
+                                <option value="Đắc Nhân Tâm (89.000đ)">Đắc Nhân Tâm (89.000đ)</option>
+                                <option value="Nhà Giả Kim (79.000đ)">Nhà Giả Kim (79.000đ)</option>
+                                <option value="Cà phê cùng Tony (95.000đ)">Cà phê cùng Tony (95.000đ)</option>
+                            </select>
+                            <small class="error-msg" id="bookChoiceError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity">Số lượng (1–50) *</label>
+                            <input type="number" id="quantity" name="quantity" min="1" max="50" value="1" required>
+                            <small class="error-msg" id="quantityError"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="note">Ghi chú (không bắt buộc)</label>
+                        <textarea id="note" name="note" rows="3" placeholder="VD: Giao giờ hành chính,..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Gửi đăng ký</button>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-logo">Tiệm sách An Nhiên.</p>
+            <p class="footer-copy">Địa chỉ: Quận 1, TP. HCM</p>
+        </div>
+    </footer>
+</body>
+</html>
